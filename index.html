@@ -95,6 +95,28 @@
             cursor: pointer;
         }
 
+        /* Support Pathways page: more air between sections */
+        #infrastructure h2 { margin-bottom: 1.5rem; }
+        #infrastructure h3 { margin-top: 2.75rem; margin-bottom: 0.75rem; }
+        #infrastructure p { margin-bottom: 1.25rem; }
+
+        /* Keep the top bar on one line on laptop and desktop screens */
+        @media (min-width: 1000px) {
+            .nav-links a, .logo { white-space: nowrap; }
+        }
+        @media (max-width: 1400px) and (min-width: 1000px) {
+            .nav-links { gap: 1.5rem; }
+        }
+        @media (max-width: 1150px) and (min-width: 1000px) {
+            .nav-links { gap: 1rem; }
+            .nav-links a { font-size: 0.75rem; letter-spacing: 0.03em; }
+            .logo { font-size: 1.6rem; }
+        }
+        @media (max-width: 999px) and (min-width: 769px) {
+            .nav-links { flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem 1.25rem; }
+            .nav-links a { font-size: 0.75rem; white-space: nowrap; }
+        }
+
         .nav-links a::after {
             content: '';
             position: absolute;
@@ -650,6 +672,20 @@
         #project .page-content h3 {
             margin: 0 0 1.5rem 0;
         }
+
+        /* Match The Project page to the Home page type */
+        #project .page-title {
+            font-size: 4.5rem;
+            line-height: 1.1;
+        }
+        #project .page-content p {
+            line-height: 1.8;
+            letter-spacing: 0.02em;
+        }
+        @media (max-width: 768px) {
+            #project .page-title { font-size: 2.5rem; }
+            #project .page-content p { font-size: 1rem; }
+        }
     </style>
 </head>
 <body>
@@ -664,6 +700,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a onclick="showPage('home')" class="nav-link active" data-page="home">Home</a></li>
                 <li><a onclick="showPage('project')" class="nav-link" data-page="project">The Project</a></li>
+                <li><a onclick="showPage('infrastructure')" class="nav-link" data-page="infrastructure">Support Pathways</a></li>
                 <li><a onclick="showPage('team')" class="nav-link" data-page="team">Team</a></li>
                 <li><a onclick="showPage('advisory')" class="nav-link" data-page="advisory">Advisory Board</a></li>
                 <li><a onclick="showPage('publications')" class="nav-link" data-page="publications">Publications</a></li>
@@ -693,9 +730,9 @@
                         Photo: Michael Pollard</p>
                     </div>
 
-                    <p>The UK is increasingly reliant on overseas migrant workers in hospitals, in homes, and in GP surgeries. Across the country, there are critical labour shortages of medical professionals. At the same time, having risked their lives trying to find sanctuary in Britian, refugee doctors are often denied the right to work.</p>
+                    <p>The UK is increasingly reliant on overseas migrant workers in hospitals, in homes, and in GP surgeries. Across the country, there are critical labour shortages of medical professionals. At the same time, having risked their lives trying to find sanctuary in Britain, refugee doctors are often denied the right to work.</p>
                     <p>This project addresses these intersecting crises. We are documenting the lived experiences and employment pathways of refugee medical professionals in Northeast England. Our aim is to understand the effects that inclusion and exclusion to retraining programmes and employment are having for refugees and their extended communities in the region (and beyond).</p>
-                    <p>This project brings together a dynamic partnership between human geographers, medical researchers and filmmakers at Newcastle University who are working in solidarity with <a href="https://i-p-c.org/" target="_blank" style="color: var(--text-primary); text-decoration: none; border-bottom: 1px solid var(--text-primary); transition: opacity 0.3s ease;">Investing in People and Culture (IPC)</a>, a refugee-led charity and advocacy organisation based in Middlesborough.</p>
+                    <p>This project brings together a dynamic partnership between human geographers, medical researchers and filmmakers at Newcastle University who are working in solidarity with <a href="https://i-p-c.org/" target="_blank" style="color: var(--text-primary); text-decoration: none; border-bottom: 1px solid var(--text-primary); transition: opacity 0.3s ease;">Investing in People and Culture (IPC)</a>, a refugee-led charity and advocacy organisation based in Northeast England.</p>
                     <p>We are building a stronger partnership between the IPC, Newcastle University and Newcastle Hospitals NHS Foundation Trust. We are helping address critical NHS workforce shortages through inclusive pathways to retraining and employment.</p>
 
                 <!-- Banner image -->
@@ -727,6 +764,13 @@
                 <p>We are documenting the lived experiences of work of refugees who have been displaced and forced to find sanctuary in the UK.</p>
                 <p>We believe there is a moral, social, political and economic imperative to assist refugee professionals who have been forcibly displaced from their home countries.</p>
 
+                <p>At a moment of escalating critical labour shortages and widening health inequalities, enabling refugee doctors to re-enter the workforce is both a humanitarian imperative and a practical response to regional and national healthcare pressures.</p>
+                <p>These are skilled professionals who (when permitted) are making critical contributions to the United Kingdom.</p>
+
+                <p><em>Refugees Care</em> is important in key respects. Firstly, there is little existing knowledge concerning the long-term socio-economic integration and wellbeing of refugee health professionals in Northeast England; secondly, there is a gap in knowledge about the possible deskilling of refugee health professionals for whom there is no pathway to reaccreditation.</p>
+                <p>Our study is particularly significant as there has been little scholarly or media focus on the experiences of refugee health workers in Northeast England—a crucial region that, per capita, has the UK's highest concentration of dispersed asylum seekers, many of whom reside in areas of high economic deprivation.</p>
+                <p>Our objectives are three-fold. One, we will document 'best retraining practices' across the UK to evaluate and inform the programming of the project's community partner. Two, we are building a formal institutional partnership between community advocacy organisation, Newcastle University and Newcastle Hospitals NHS Foundation Trust. Three, we will create a documentary film offering powerful insight into the lives of refugee health professionals. This output will be circulated to substantively raise the public understanding of refugees in the UK. With accompanying public forums, the film will be screened in locations across the UK.</p>
+
                 <!-- Three project images -->
                 <div style="display: flex; justify-content: center; gap: 2rem; padding: 2rem 0; flex-wrap: wrap; margin: 1rem 0;">
                     <div style="width: 300px; height: 400px; overflow: hidden; border-radius: 4px;">
@@ -743,29 +787,31 @@
                     </div>
                 </div>
 
-                <p>At a moment of escalating critical labour shortages and widening health inequalities, enabling refugee doctors to re-enter the workforce is both a humanitarian imperative and a practical response to regional and national healthcare pressures.</p>
-                <p>These are skilled professionals who (when permitted) are making critical contributions to the United Kingdom.</p>
+                <p style="font-size: 0.75rem; color: #666; margin-top: 3rem; margin-left: auto; margin-right: 0; max-width: 50%; line-height: 1.6; text-align: right;">*<a href="https://threadbearingwitness.com/" target="_blank" style="color: #666; text-decoration: none; border-bottom: 1px solid #666;">Thread Bearing Witness</a> project. Alice Kettle with contributions from Pipka/Lesvos Solidarity, Ahmad Ali, Somaya Hossaini, Yakob & many other residents at Calais refugee camp working with Suzanne Partridge; Nahomie Bukasa, Sahira Khan and Ai Ling with Linda Leroy at the Helen Bamber Foundation; Nisrin Albyrouty, Khouloud Alkurd, Heba Almnini, Heidi Ambruster, Marwa Ammar, Amal Ayoubi, Stella Charman, Susan Colverson, Jenny Cuffe, Lama Hamami, Miriam Jones, Asmaa, Ruth le Mesurier, Vanessa Rolf, Samar Sobeih, Chaymae Yousfi & many children from English Chat Winchester; Farhia Ahmed Ali, Nawad Hersi Duale, Amran Mohamud Ismail with Refugee Action working with artists Jenny Eden and Richard Harris; Julie Firman, Victoria Hartley, Louise Jung, Susan Kamara, Sam.<br>
+                Various threads and life jacket material on printed canvas<br>
+                3m x 8m<br>
+                Photos: Joe Low<br>
+                All images are subject to copyright Alice Kettle.</p>
+            </div>
+        </section>
 
-                <p><em>Refugees Care</em> is important in key respects. Firstly, there is little existing knowledge concerning the long-term socio-economic integration and wellbeing of refugee health professionals in Northeast England; secondly, there is a gap in knowledge about the possible deskilling of refugee health professionals for whom there is no pathway to reaccreditation.</p>
-                <p>Our study is particularly significant as there has been little scholarly or media focus on the experiences of refugee health workers in Northeast England—a crucial region that, per capita, has the UK's highest concentration of dispersed asylum seekers, many of whom reside in areas of high economic deprivation.</p>
-                <p>Our objectives are three-fold. One, we will document 'best retraining practices' across the UK to evaluate and inform the programming of the project's community partner. Two, we are building a formal institutional partnership between community advocacy organisation, Newcastle University and Newcastle Hospitals NHS Foundation Trust. Three, we will create a documentary film offering powerful insight into the lives of refugee health professionals. This output will be circulated to substantively raise the public understanding of refugees in the UK. With accompanying public forums, the film will be screened in locations across the UK.</p>
+        <!-- SUPPORT PATHWAYS PAGE -->
+        <section id="infrastructure" class="page-section">
+            <div class="page-content">
+                <h1 class="page-title">Support Pathways</h1>
+                <h2 style="font-family: 'Crimson Pro', serif; font-size: 2rem; font-weight: 300; letter-spacing: -0.01em;">A Structured Programme with Newcastle Hospitals</h2>
+                <p>In early 2027, Newcastle upon Tyne Hospitals NHS Foundation Trust will begin a six-month structured pilot programme for ten <a href="https://i-p-c.org/repod/" target="_blank" style="color: inherit; text-decoration: none;"><span style="border-bottom: 1px solid currentColor;">REPOD</span></a> doctors. Participants will receive an enhanced Trust induction alongside a dedicated induction for international medical graduates, covering how the NHS works and the patient journey, multidisciplinary team working, audit and quality improvement, portfolio development, ethics and information governance. Each doctor will then be matched to a suitable clinical area, taking account of their previous experience and specialty background. The programme offers two routes. Doctors who are already GMC-registered will gain hands-on clinical experience, working within their clinical area for six months with defined clinical and educational supervision. Doctors who are not yet GMC-registered, because they have still to complete PLAB, will join a structured clinical observership, observing clinical practice and training alongside NHS teams. Dedicated Medical Education staff will co-ordinate the programme and support participants throughout.</p>
 
                 <h2 style="font-family: 'Crimson Pro', serif; font-size: 2rem; font-weight: 300; letter-spacing: -0.01em;">Supporting Measures in Place at Newcastle University</h2>
 
                 <h3 style="font-family: 'Crimson Pro', serif; font-size: 1.4rem; font-weight: 400;">Occasional Student Post-Graduate Registration</h3>
-                <p><a href="https://i-p-c.org/repod/" target="_blank" style="color: inherit; text-decoration: none;"><span style="border-bottom: 1px solid currentColor;">REPOD</span></a> members can apply to be registered as Occasional PGR Students within the School of Medicine at Newcastle University. This visiting status registers them with the University for a fixed period under a named academic host, embedding them in the School's academic community without the fees or commitments of a degree programme. Registration provides a university smartcard, IT account and email, and Eduroam WiFi access, along with entry to and borrowing rights at the University library and access to study spaces. The status opens access to the University's careers advice, student wellbeing, counselling services, and possible work opportunities. All registration fees have been waived, so the status is free to REPOD members.</p>
+                <p><a href="https://i-p-c.org/repod/" target="_blank" style="color: inherit; text-decoration: none;"><span style="border-bottom: 1px solid currentColor;">REPOD</span></a> members are being registered as Occasional PGR Students within the School of Medicine at Newcastle University. This visiting status registers them with the University for a fixed period under a named academic host, embedding them in the School's academic community without the fees or commitments of a degree programme. Registration provides a university smartcard, IT account and email, and Eduroam WiFi access, along with entry to and borrowing rights at the University library and access to study spaces. It also includes access to the School of Medicine's medical learning environment, a custom-built online virtual learning platform which acts as a centralised hub for medical students to access all their course materials and supporting resources throughout their degree. Registration also allows access to the School's Clinical Skills Laboratory. The status opens access to the University's careers advice, student wellbeing, counselling services, and possible work opportunities. All registration fees have been waived, so the status is free to REPOD members.</p>
 
                 <h3 style="font-family: 'Crimson Pro', serif; font-size: 1.4rem; font-weight: 400;">North East Solidarity and Teaching Partnership</h3>
                 <p>Through our partnership with <a href="https://www.nemp.org.uk/services/nest/north-east-solidarity-and-teaching-nest/" target="_blank" style="color: inherit; text-decoration: none;">N.E.S.T. (<span style="border-bottom: 1px solid currentColor;">North East Solidarity and Teaching</span>)</a>, part of Newcastle University Students' Union, refugee medical professionals can access a weekly study partner who is a medical student at Newcastle University. The study partner is not a teacher or a mentor; they are a fellow learner who will support refugees as they work through the OET/IELTS curriculum covered by REPOD, whether that means practising medical English, talking through course material, or preparing together. These weekly sessions are also a genuine exchange: student study partners will learn from refugees&rsquo; training, their professional experience, and knowledge of healthcare systems around the world. We hope these partnerships will grow into lasting connections within Newcastle's medical community.</p>
 
                 <h3 style="font-family: 'Crimson Pro', serif; font-size: 1.4rem; font-weight: 400;">NCL in Action</h3>
                 <p>With NU Alumni Engagement, we have organised a mentoring programme connecting alumni medical graduates with refugee medical professionals in the Northeast. This focuses on delivering in-person and online mentoring through GMC registration, PLAB and speciality applications, as well as preparation for mock interviews and application feedback, orientation on NHS workplace culture and more. See: <a href="https://www.ncl.ac.uk/ncl-in-action/career-development/medical-mentoring/" target="_blank" style="color: inherit; border-bottom: 1px solid currentColor; text-decoration: none;">https://www.ncl.ac.uk/ncl-in-action/career-development/medical-mentoring/</a></p>
-
-                <p style="font-size: 0.75rem; color: #666; margin-top: 3rem; margin-left: auto; margin-right: 0; max-width: 50%; line-height: 1.6; text-align: right;">*<a href="https://threadbearingwitness.com/" target="_blank" style="color: #666; text-decoration: none; border-bottom: 1px solid #666;">Thread Bearing Witness</a> project. Alice Kettle with contributions from Pipka/Lesvos Solidarity, Ahmad Ali, Somaya Hossaini, Yakob & many other residents at Calais refugee camp working with Suzanne Partridge; Nahomie Bukasa, Sahira Khan and Ai Ling with Linda Leroy at the Helen Bamber Foundation; Nisrin Albyrouty, Khouloud Alkurd, Heba Almnini, Heidi Ambruster, Marwa Ammar, Amal Ayoubi, Stella Charman, Susan Colverson, Jenny Cuffe, Lama Hamami, Miriam Jones, Asmaa, Ruth le Mesurier, Vanessa Rolf, Samar Sobeih, Chaymae Yousfi & many children from English Chat Winchester; Farhia Ahmed Ali, Nawad Hersi Duale, Amran Mohamud Ismail with Refugee Action working with artists Jenny Eden and Richard Harris; Julie Firman, Victoria Hartley, Louise Jung, Susan Kamara, Sam.<br>
-                Various threads and life jacket material on printed canvas<br>
-                3m x 8m<br>
-                Photos: Joe Low<br>
-                All images are subject to copyright Alice Kettle.</p>
             </div>
         </section>
 
@@ -863,12 +909,16 @@
         <section id="publications" class="page-section" style="position: relative; min-height: 600px; padding-bottom: 300px;">
             <div class="page-content" style="padding-top: 6rem; padding-bottom: 3rem;">
                 <h1 class="page-title" style="margin-bottom: 3rem;">Publications</h1>
-                <p style="text-align: left; margin-bottom: 3rem;">Many wonderful articles and papers and other writings to come!</p>
+                <p style="margin-bottom: 1.5rem;"><strong>Publications</strong></p>
+                <p style="margin-bottom: 1.5rem;">(In preparation). 'Beyond deskilling: Refugee doctors and the state production of wasted expertise'.</p>
+                <p style="margin-bottom: 1.5rem;">2026. Refugee Mentoring Programme Guide. Refugees Care Project, Newcastle University.</p>
+                <p style="margin-bottom: 3rem;">2026. Handbook for Occasional PGR Students. Refugees Care Project, Newcastle University.</p>
 
                 <p style="margin-bottom: 1.5rem;"><strong>Presentations</strong></p>
-                <p style="margin-bottom: 1.5rem;">2026. 'Building social infrastructure in Northeast England'. Newcastle University's Sanctuary Committee.</p>
+                <p style="margin-bottom: 1.5rem;">2026. 'Entanglements of care and violence in the lives of refugee medical professionals'. Royal Geographical Society (with IBG), London.</p>
                 <p style="margin-bottom: 1.5rem;">2026. 'Reciprocal sanctuary: Refugee healthcare work and shared care'. Royal Geographical Society (with IBG), London.</p>
-                <p>2026. 'Entanglements of care and violence in the lives of refugee medical professionals'. Royal Geographical Society (with IBG), London.</p>
+                <p style="margin-bottom: 1.5rem;">2026. 'Refugees Care'. ESRC North East regional event, Durham University.</p>
+                <p>2026. 'Building social infrastructure in Northeast England'. Newcastle University's Sanctuary Committee.</p>
 
             </div>
 
